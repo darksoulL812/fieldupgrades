@@ -1,0 +1,12 @@
+Copyright (c) 2026 darksoul812
+All Rights Reserved.
+
+PERMISSION AND RESTRICTIONS:
+This software and associated files (the "Mod"), including but not limited to source code, compiled binaries, textures, 3D models, sounds, and configurations, are the exclusive intellectual property of the copyright holder.
+
+1. No Distribution: You may not upload, mirror, host, or distribute this Mod on any website, launcher, or platform without explicit written permission from the author.
+2. No Modification: You may not decompile, reverse engineer, modify, adapt, or create derivative works based on this Mod or its assets.
+3. No Commercial Use: You may not sell, monetize, or use this Mod or any of its parts for commercial purposes.
+4. Modpacks: Inclusion of this Mod in public or private modpacks is strictly prohibited unless explicitly authorized by the author.
+
+THE MOD IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS MOD.
